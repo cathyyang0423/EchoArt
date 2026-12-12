@@ -833,3 +833,20 @@ footer p {
 .page-section .about-grid {
   gap: 24px;
 }
+
+/* Reduce spacing outside the About cards */
+
+/* Heading to description */
+.page-section > h2 {
+  margin-bottom: 14px;
+}
+
+/* Description line spacing */
+.page-section > p {
+  line-height: 1.2;
+}
+
+/* Description to cards */
+.page-section > .about-grid {
+  margin-top: 24px;
+}
