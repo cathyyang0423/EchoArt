@@ -859,3 +859,13 @@ footer p {
 .future-events {
   margin-top: -105px;
 }
+
+/* Values box: more line spacing, same box size */
+.page-section .about-card:nth-child(3) {
+  padding: 24px 28px;
+}
+
+.page-section .about-card:nth-child(3) p {
+  line-height: 1.35;
+  margin: 0;
+}
