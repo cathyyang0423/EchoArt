@@ -850,3 +850,7 @@ footer p {
 .page-section > .about-grid {
   margin-top: 24px;
 }
+
+.nav-links a {
+  font-size: 20px;
+}
