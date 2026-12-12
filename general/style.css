@@ -770,3 +770,27 @@ footer p {
   outline: 3px solid #ff7568;
   outline-offset: 4px;
 }
+
+/* Match Future Events text styling */
+
+.future-events .about-card ul,
+.future-events .about-card li {
+  font-family: "Inter", sans-serif;
+  font-size: 20px;
+  line-height: 1.35;
+  color: #555;
+}
+
+.future-events .about-card ul {
+  padding-left: 24px;
+  margin-top: 12px;
+}
+
+.future-events .about-card li {
+  margin-bottom: 12px;
+}
+
+.future-events .about-card li strong {
+  font-weight: 800;
+  color: #111;
+}
