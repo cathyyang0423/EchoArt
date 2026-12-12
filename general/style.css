@@ -794,3 +794,24 @@ footer p {
   font-weight: 800;
   color: #111;
 }
+
+/* Future Events: Make cards fit their content */
+
+.future-events .about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 2fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.future-events .about-card {
+  height: auto;
+  align-self: start;
+}
+
+/* Keep mobile layout responsive */
+@media (max-width: 768px) {
+  .future-events .about-grid {
+    grid-template-columns: 1fr;
+  }
+}
