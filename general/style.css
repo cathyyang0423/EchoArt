@@ -869,3 +869,53 @@ footer p {
   line-height: 1.35;
   margin: 0;
 }
+
+/* Balanced Future Events layout */
+
+.future-events .about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.8fr;
+  grid-template-areas:
+    "weekly events"
+    "prompts events";
+  gap: 24px;
+  align-items: stretch;
+}
+
+/* First box - top left */
+.future-events .about-card:nth-child(1) {
+  grid-area: weekly;
+}
+
+/* Second box - bottom left */
+.future-events .about-card:nth-child(2) {
+  grid-area: prompts;
+}
+
+/* Third box - entire right side */
+.future-events .about-card:nth-child(3) {
+  grid-area: events;
+}
+
+/* Keep boxes aligned */
+.future-events .about-card {
+  height: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  align-self: stretch;
+}
+
+/* Mobile layout */
+@media (max-width: 768px) {
+  .future-events .about-grid {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "weekly"
+      "prompts"
+      "events";
+  }
+
+  .future-events .about-card {
+    height: auto;
+  }
+}
