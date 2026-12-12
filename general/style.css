@@ -854,3 +854,8 @@ footer p {
 .nav-links a {
   font-size: 20px;
 }
+
+/* Reduce space before Future Events */
+.future-events {
+  margin-top: -105px;
+}
